@@ -42,6 +42,13 @@ header .w{display:flex;align-items:center;gap:14px;padding-block:24px}
 .ab{border-block:1px solid var(--c);background:var(--z2)}.ab .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px;padding-block:clamp(40px,5vw,68px)}
 .ab h2{font-size:clamp(28px,3.4vw,46px);max-width:17em}.ab .dg{margin:0;align-self:center}
 .kb{padding-top:clamp(36px,5vw,72px)}.kb h1{margin:0;font-size:clamp(44px,7vw,96px)}
+/* bugün */
+[hidden]{display:none!important}.kk{color:var(--s);text-decoration:underline;text-underline-offset:3px;font-size:15.5px}.kk:hover{color:var(--y)}
+.tb{display:grid;gap:26px;max-width:46em}.tb>div{display:grid;grid-template-columns:4.2em 1fr;align-items:baseline;gap:18px}.tb b{font:500 34px/1 var(--bas);color:var(--k);font-variant-numeric:lining-nums}.tb p{font-size:19px}
+.dg2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,4vw,64px)}.dg2 h3{font-size:25px;line-height:1.2;margin-bottom:10px}.dg2 .se{margin-top:8px}
+.st,.hv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 20px}.st b,.hv b{display:block;font:500 clamp(32px,3.6vw,50px)/1.1 var(--bas);font-variant-numeric:lining-nums tabular-nums}.st span,.hv span{color:var(--s);font-size:16px}
+.hv{grid-template-columns:repeat(4,minmax(0,1fr));margin:28px 0}select{display:block;margin-top:8px;font:inherit;color:var(--y);background:var(--z2);border:1px solid var(--c);border-radius:8px;padding:10px 14px;min-width:220px}
+.bgn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px clamp(32px,6vw,96px);border-bottom:1px solid var(--c)}.bgn h2{font-size:clamp(28px,3vw,42px);margin-bottom:28px}.bgn .dg2{grid-template-columns:1fr;gap:26px}.bgn .dg2 h3{font-size:22px}.bgn .dg2 p:not(.se){display:none}.bgn .dg{margin:0;justify-self:start}
 /* yazı sayfası */
 figure{margin:2.2em 0}figure img{height:auto}figcaption{color:var(--s);font-size:15.5px;line-height:1.5;margin-top:10px}figcaption a,.fk a{text-decoration:underline;text-underline-offset:3px}.fk{grid-column:2;margin-top:calc(-1*clamp(16px,4vw,70px))}
 .yk{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,84px);align-items:end;padding-block:clamp(24px,4vw,56px) clamp(40px,5vw,72px)}
@@ -60,7 +67,7 @@ figure{margin:2.2em 0}figure img{height:auto}figcaption{color:var(--s);font-size
 footer{border-top:1px solid var(--c);color:var(--s);font-size:16px}footer .w{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px;padding-block:52px 40px}
 footer p{max-width:27em;margin-top:18px}footer li{padding:4px 0}footer a:hover{color:var(--y)}.al{grid-column:1/-1;border-top:1px solid var(--c);padding-top:22px;font-size:15px;display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}.al a{margin-inline-end:24px}.kl{margin:1.2em 0;font-size:19px}.kl li{border-bottom:1px solid var(--c)}.kl a{display:block;padding:12px 0}.kl a:hover{color:var(--k)}
 @media(max-width:1000px){.yz{grid-template-columns:1fr}.me{max-width:none}.iz,.vz{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.vz{grid-template-columns:1fr}header .w{flex-wrap:wrap;gap:14px;padding-block:18px 0}.lo{width:98px}.tm{margin-inline-start:auto}.ko{order:3;flex:0 0 calc(100% + 2*var(--ken));margin-inline:calc(-1*var(--ken));padding-inline:var(--ken);overflow-x:auto;scrollbar-width:none;gap:24px;padding-bottom:8px}
+@media(max-width:760px){.bgn,.dg2{grid-template-columns:1fr}.st,.hv{grid-template-columns:1fr 1fr}.tb>div{gap:10px;grid-template-columns:3.6em 1fr}.tb b{font-size:28px}.vz{grid-template-columns:1fr}header .w{flex-wrap:wrap;gap:14px;padding-block:18px 0}.lo{width:98px}.tm{margin-inline-start:auto}.ko{order:3;flex:0 0 calc(100% + 2*var(--ken));margin-inline:calc(-1*var(--ken));padding-inline:var(--ken);overflow-x:auto;scrollbar-width:none;gap:24px;padding-bottom:8px}
 .on,.yk{grid-template-columns:1fr}.on .go{order:-1;min-height:0;aspect-ratio:1}.on .ya{padding-block:28px 40px;gap:24px}.on p{font-size:18px}.yk{gap:28px}.fk{grid-column:1;margin-top:-16px}.yk .go{aspect-ratio:1}.me{font-size:18.5px}
 .iz{gap:36px 16px}.iz h3{font-size:20px}.iz .gun{font-size:14px;gap:8px;margin-top:12px}.iz .gun b{font-size:32px}footer .w{grid-template-columns:1fr 1fr}footer .w>div:first-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
