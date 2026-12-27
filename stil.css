@@ -107,3 +107,8 @@ body>header{position:sticky;top:0;z-index:15;background:var(--z);border-bottom:1
 /* bülten */
 #bulten{max-width:34rem;margin:1.2rem auto 0;text-align:start}#bulten .bs{display:flex;gap:.6rem;flex-wrap:wrap}#bulten input[type=email]{flex:1 1 14rem;min-width:0;font:inherit;font-size:1rem;padding:.8rem 1rem;border:1px solid #8886;border-radius:6px;background:#fff;color:#161616}#bulten button{border:0;cursor:pointer;font:inherit}#bulten button:disabled{opacity:.6}#bulten .bo{display:flex;gap:.6rem;align-items:flex-start;margin:.9rem 0;font-size:.88rem;line-height:1.5}#bulten .bo input{margin-top:.25rem;flex:none}#bulten .bo a,.by a{text-decoration:underline;color:inherit}#bulten .bm{min-height:1.5em;font-size:.95rem}.by{font-size:.95rem}
 .ab:has(#bulten) .w{display:block}.ab:has(#bulten) h2{margin-bottom:.4em}#bulten{margin-inline:0}
+/* sade menü, gündem görselleri, akademi */
+.ko{align-items:center}.ko .kn2{font-size:inherit}.ko .kn2 summary{border:0;border-bottom:1px solid transparent;border-radius:0;padding:6px 0}.ko .kn2 summary:hover,.ko .kn2[open] summary,.ko .kn2 summary[aria-current]{border-color:var(--k)}.ko .kn2 div{inset-inline:0 auto;width:210px;grid-template-columns:1fr}.ko .kn2 div a{border:0}
+.dg2 figure{margin:0 0 16px}.dg2 figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}.dg2 figcaption{font-size:13.5px;margin-top:6px;opacity:.75}.bgn .dg2 figure{margin-bottom:10px}
+.akb{border:1px solid var(--c);border-radius:8px;padding:18px 20px}.akb p{margin:.5em 0;font-size:15.5px;overflow-wrap:anywhere}
+@media(max-width:760px){.ko{overflow:visible!important;gap:0!important;justify-content:space-between}.ko .kn2 summary{padding:6px 0!important}}
