@@ -110,7 +110,7 @@ body>header{position:sticky;top:0;z-index:15;background:var(--z);border-bottom:1
 /* sade menü, gündem görselleri, akademi */
 .ko{align-items:center}.ko .kn2{font-size:inherit}.ko .kn2 summary{border:0;border-bottom:1px solid transparent;border-radius:0;padding:6px 0}.ko .kn2 summary:hover,.ko .kn2[open] summary,.ko .kn2 summary[aria-current]{border-color:var(--k)}.ko .kn2 div{inset-inline:0 auto;width:210px;grid-template-columns:1fr}.ko .kn2 div a{border:0}
 .dg2 figure{margin:0 0 16px}.dg2 figure img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}.dg2 figcaption{font-size:13.5px;margin-top:6px;opacity:.75}.bgn .dg2 figure{margin-bottom:10px}
-.akb{border:1px solid var(--c);border-radius:8px;padding:18px 20px}.akb p{margin:.5em 0;font-size:15.5px;overflow-wrap:anywhere}
+.akb{border:1px solid var(--c);border-radius:8px;padding:18px 20px}.akb p{margin:.5em 0;font-size:15.5px;overflow-wrap:anywhere}.me .akb{margin-top:34px}.me .akb h2{margin:0 0 .3em;font-size:21px}.me .akb p::first-letter{all:unset}
 @media(max-width:760px){.ko{overflow:visible!important;gap:0!important;justify-content:space-between}.ko .kn2 summary{padding:6px 0!important}}
 
 /* sesli okuma */
